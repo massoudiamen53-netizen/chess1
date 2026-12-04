@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+
+# Keep the old URL working
+[[redirects]]
+  from = "/chess-online.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/chess-online"
+  to = "/"
+  status = 301
